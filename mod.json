@@ -1,0 +1,51 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "custom.media-pause-at-percent",
+	"name": "Media Pause at Percent",
+	"version": "v1.0.0",
+	"developer": "Custom",
+	"description": "Pauses YouTube, Spotify and other media when you reach a percentage you pick.",
+	"settings": {
+		"percentages": {
+			"name": "Pause at %",
+			"description": "The percentage(s) that pause your media. Separate several with commas, for example <cy>50, 80, 95</c>.",
+			"type": "string",
+			"default": "80",
+			"filter": "0123456789., %"
+		},
+		"unpause-on-death": {
+			"name": "Unpause when you die",
+			"description": "Un-pause the media this mod paused when you die. Also applies when you restart, quit or beat the level.",
+			"type": "bool",
+			"default": true
+		},
+		"unpause-in-menu": {
+			"name": "Unpause while game is paused",
+			"description": "Un-pause your media while the Geometry Dash pause menu is open, and pause it again when you resume the level.",
+			"type": "bool",
+			"default": false
+		},
+		"in-practice": {
+			"name": "Work in practice mode",
+			"description": "Also pause media when you reach your percentage in practice mode.",
+			"type": "bool",
+			"default": false
+		},
+		"in-startpos": {
+			"name": "Work with start positions",
+			"description": "Also pause media when you're playing from a start position. Only triggers if the start position is before your percentage.",
+			"type": "bool",
+			"default": false
+		},
+		"pause-method": {
+			"name": "Pause method",
+			"description": "<cg>Pause what's playing</c> asks Windows to pause every app that is currently playing (YouTube in any browser, Spotify, etc.) and never starts anything by accident.\n\n<cy>Press play/pause key</c> simulates the keyboard media key once. Use it only if the first option doesn't work for some app; it toggles, so if nothing was playing it will START playback.",
+			"type": "string",
+			"default": "Pause what's playing",
+			"one-of": ["Pause what's playing", "Press play/pause key"]
+		}
+	}
+}
