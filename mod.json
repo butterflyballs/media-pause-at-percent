@@ -1,11 +1,11 @@
 {
-	"geode": "5.11.2",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081"
+		"win": "2.2091"
 	},
 	"id": "custom.media-pause-at-percent",
 	"name": "Media Pause at Percent",
-	"version": "v1.0.0",
+	"version": "v1.1.0",
 	"developer": "Custom",
 	"description": "Pauses YouTube, Spotify and other media when you reach a percentage you pick.",
 	"settings": {
